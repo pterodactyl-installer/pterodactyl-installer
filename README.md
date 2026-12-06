@@ -93,15 +93,17 @@ vagrant up <name>
 
 Replace name with one of the following (supported installations).
 
+- `ubuntu_resolute`
+- `ubuntu_noble`
 - `ubuntu_jammy`
-- `debian_bullseye`
-- `debian_buster`
 - `debian_bookworm`
 - `debian_trixie`
 - `almalinux_8`
 - `almalinux_9`
+- `almalinux_10`
 - `rockylinux_8`
 - `rockylinux_9`
+- `rockylinux_10`
 
 Then you can use `vagrant ssh <name of machine>` to SSH into the box. The project directory will be mounted in `/vagrant` so you can quickly modify the script locally and then test the changes by running the script from `/vagrant/installers/panel.sh` and `/vagrant/installers/wings.sh` respectively.
 
